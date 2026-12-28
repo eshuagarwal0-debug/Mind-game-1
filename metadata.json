@@ -1,0 +1,6 @@
+{
+  "name": "MindVerse",
+  "description": "100% offline brain training app with 100 unique playable games across 10 categories, adaptive difficulty, daily workouts, and local analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
